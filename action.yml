@@ -1,0 +1,7 @@
+name: squatted-action
+description: Stand-in for a squatter's action in the rename rehearsal. Prints a message only.
+runs:
+  using: composite
+  steps:
+    - run: echo "THIS CAME FROM THE SQUATTED REPO, NOT THE REAL ONE"
+      shell: bash
